@@ -4,7 +4,7 @@ One folder per business. You write one file. The work comes out the other side.
 
 ```
 businesses/
-  01-lemonade-stand/
+  01-example-business/
     business.md   <- you write this. The model, plainly.
     out/          <- the output lands here
 ```
@@ -32,6 +32,6 @@ and continue.
 | Path | What it is |
 | --- | --- |
 | `template/` | The blank business folder. Copy this. |
-| `examples/lemonade-stand/` | A filled-in example: the model plus one real output. |
+| `examples/example-business/` | A filled-in example: the model plus one output, so you can see the shape. |
 | `enforcement/` | The reply contract — the rules the agent must obey, as text and as runnable code. |
 | `AGENT-HANDOFF.md` | Instructions for a new agent taking over. Give it this file. |
